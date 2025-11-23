@@ -93,6 +93,9 @@ streamlit run frontend.py
 6. Once complete, `/end_interview` generates **JSON feedback** with scores and insights.  
 7. Streamlit displays results in a structured visual format.
 
+![System Architecture](images/architecture.png)
+
+
 ---
 
 ## 🧩 Key Design Decisions
