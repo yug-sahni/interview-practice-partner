@@ -100,4 +100,4 @@ This project follows a simple **client–server architecture**:
 ├── requirements.txt  # Python dependencies
 ├── .env.example      # Example env file (for GEMINI_API_KEY)
 └── README.md
-```# ai-interview-practice-partner
+
